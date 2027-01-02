@@ -5,7 +5,7 @@ Empiezas con una tiendita de juegos de barrio... y ya veremos en qué termina. S
 
 ## Descargar y jugar (Windows 10 u 11, 64 bits)
 
-1. Ve a **[Releases](../../releases)** y descarga `DiscNotIncluded.zip` de la versión más nueva.
+1. Descarga `DiscNotIncluded.zip` de la **[versión más nueva](../../releases/latest)** (abajo, en *Assets*).
 2. Descomprímelo completo. `DiscNotIncluded.exe` y `DiscNotIncluded.pck` tienen que quedar juntos.
 3. Abre `DiscNotIncluded.exe`.
    Si Windows muestra "Windows protegió su PC", haz clic en **Más información → Ejecutar de todas formas**. Aparece porque el juego no está firmado.
@@ -21,7 +21,7 @@ Dentro del ZIP, `LEEME.txt` tiene 8 preguntas cortas. Cualquier respuesta ayuda 
 
 ## English
 
-A satirical incremental game about the end of physical games, in five acts. Download the ZIP from **[Releases](../../releases)**, unzip it all and
+A satirical incremental game about the end of physical games, in five acts. Download the ZIP from the **[latest release](../../releases/latest)**, unzip it all and
 run `DiscNotIncluded.exe` (if Windows warns you: *More info → Run anyway*; the game is not signed). Ten languages in Options. Please don't spoil
 what comes after Act 3.
 
